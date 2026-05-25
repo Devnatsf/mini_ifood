@@ -1,0 +1,373 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+}
+
+/* TOPO */
+header {
+    background-color: #ea1d2c;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* CARD RESTAURANTE */
+.card {
+    background: white;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* CARD PRODUTO */
+.produto {
+    background: white;
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+}
+
+/* IMAGEM */
+.produto img {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* BOTÃO */
+.botao {
+    background-color: #ea1d2c;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* HOVER */
+.botao:hover {
+    background-color: #c91825;
+}
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #ea1d2c, #ff5a5f);
+    margin: 0;
+}
+
+/* CENTRALIZA */
+.login-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 320px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    align-items: center;
+}
+
+/* INPUT */
+.login-box input {
+    width: 92%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+   
+}
+
+/* BOTÃO */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ea1d2c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.login-box button:hover {
+    background-color: #c91825;
+}
+
+/* CONTAINER PADRÃO */
+.container {
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+/* BOX DO PAINEL */
+.painel-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+}
+
+/* BOTÕES DO PAINEL */
+.painel-botoes {
+    margin-top: 20px;
+    display: grid;
+    gap: 15px;
+}
+
+/* BOTÕES GRANDES */
+.botao-card {
+    display: block;
+    padding: 15px;
+    background-color: #ea1d2c;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.botao-card:hover {
+    background-color: #c91825;
+}
+
+/* BOTÃO SAIR */
+.botao-sair {
+    display: block;
+    padding: 12px;
+    background-color: #333;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    
+}
+
+.botao-sair:hover {
+    background-color: #000;
+}
+/* CENTRALIZA FORM */
+.form-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BOX FORM */
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* INPUTS */
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÃO */
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    background-color: #ea1d2c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.form-box button:hover {
+    background-color: #c91825;
+}
+
+/* LINK */
+.form-box a {
+    display: block;
+    margin-top: 15px;
+    color: #ea1d2c;
+    text-decoration: none;
+}
+
+/* CARD DE PRODUTO */
+.produto-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+/* IMAGEM */
+.produto-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* INFO */
+.produto-info {
+    flex: 1;
+    margin-left: 15px;
+}
+
+/* AÇÕES */
+.produto-acoes {
+    display: flex;
+    gap: 10px;
+}
+
+/* BOTÕES */
+.btn-editar {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-editar:hover {
+    background-color: #0056b3;
+}
+
+.btn-excluir {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn-excluir:hover {
+    background-color: #a71d2a;
+}
+
+/* BOTÃO VOLTAR */
+.botao-voltar {
+    display: block;
+    text-align: center;
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* ITEM CARDÁPIO */
+.cardapio-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    margin: 15px auto;
+    padding: 15px;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+/* IMAGEM */
+.cardapio-item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* INFO */
+.cardapio-info {
+    flex: 1;
+    margin-left: 15px;
+}
+
+/* CATEGORIA */
+.categoria {
+    font-size: 12px;
+    background: #eee;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+/* PREÇO */
+.preco {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ea1d2c;
+}
+
+/* TOPO */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    color: white;
+    padding: 15px 30px;
+    
+}
+
+/* BOTÕES DO TOPO */
+.topo-botoes {
+    display: flex;
+    gap: 10px;
+}
+
+/* BOTÃO LOGIN */
+.btn-topo {
+    background: white;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* BOTÃO CADASTRO */
+.btn-topo-outline {
+    border: 2px solid white;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* HOVER */
+.btn-topo:hover {
+    background: #f1f1f1;
+}
+
+.btn-topo-outline:hover {
+    background: white;
+    color: white;
+}
